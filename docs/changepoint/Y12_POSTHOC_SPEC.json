@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "seed": 2026,
+ "B_boot": 200,
+ "status": "사후 보완(계획 밖, Y11 결과 열람 뒤 설계). Y-0, Y2~Y11, S5, S7, S8 v2 불변.",
+ "inputs": [
+  "20_Y_sens10/s11_power_grid.csv (Y11_meta.json의 해시와 대조)"
+ ],
+ "power_post": {
+  "late_t": [
+   2016,
+   2020,
+   2023
+  ],
+  "early_t": [
+   2008,
+   2012
+  ],
+  "delta_min_window": 0.5,
+  "level": 0.8,
+  "drop_flag": 0.2
+ },
+ "bootstrap": "저널 층화 복원추출: 고정 저널과 비고정 저널을 각각 같은 수만큼 복원추출, s5_lib 탐지(c_primary, 동결 phi) 반복, 표본 all/fixed14/within",
+ "loo": "저널 1개씩 제거(표본 fixed14는 고정 저널을 제거할 때만), 같은 탐지 재실행",
+ "expected_breaks": {
+  "all": [
+   2012,
+   2020
+  ],
+  "fixed14": [
+   2008,
+   2015,
+   2020
+  ],
+  "within": [
+   2009,
+   2015,
+   2020
+  ]
+ },
+ "near_window": 1,
+ "decision_rules": [
+  "BS1: 세 표본 모두에서 2020 +-1년 변화점 회수율 >= 0.9이면 '2020 부근 변화점은 저널 구성 표집에 견고'. 하나라도 < 0.9이면 해당 표본을 명시",
+  "LOO1: all 표본에서 저널 1개를 빼도 2020 +-1년 변화점이 모두 유지되면 '단일 저널 의존 아님'. 사라지는 저널이 있으면 목록 보고",
+  "PW2: 후반 t*(2016, 2020, 2023)와 delta >= 0.5 칸의 최소 검정력을 기저x표본별로 보고(판정 규칙 없음, 서술용)"
+ ],
+ "interpretation": "서술적이며 인과 아님. 변화점 안정성은 체제 전환의 증거가 아님(S5 N2 불통과 유지). 저널 34개(고정 14개) 표집이라 거친 변동만 반영. 지속 최소 delta와 후반/초반 요약은 y11 출력의 후처리.",
+ "created": "2026-10-22T16:27:51",
+ "sha256": "a50508ceff94bc07ac10fb0eb251b12f88ba6fb852af31b34795c8cff0549c04",
+ "refs": {
+  "Y0": "31e78a1de3d067c606d55e19d28d263c55cb5776216d2a1301242eaff7ff4795",
+  "Y2": "2b7e40cd42dbb98519c4a221684bcee0331eca2666e44301d773ea2f3ea98000",
+  "Y3": "f4a7200954e910a686ac04956692bf3bee4ab0a86ce0b05f451564048d0d044d",
+  "Y4": "97f0536df58818eb910015ebde1f7133d998e6f8f482d7f4a15f1555b0b7d292",
+  "Y5": "adcf42813f67502ca619de3552da053277979cdddee542cef7032900a794225f",
+  "Y6": "bbc78e48f02675b73cf81bdfb8056af3c484538df18835cf7d92ee2a9de7b144",
+  "Y7": "d469eb7c57d3d48adfd259f52fa859759ca5dfc9bb8e4aa6418218c0be8b2994",
+  "Y8": "3d6617b358890d3d1dd0485584b6ca357cad1b2c2f75ba38580fcdeab2e67e10",
+  "Y9": "593023c32126b154d70bf059944cc2aab3bc8669adcb0f72cd07f1fa046c5f48",
+  "Y10": "75aa1844d5e1d3f49ffdcc7f3a040af59980a64812a945265dadc4ef5283bbe7",
+  "Y11": "f6dece2f5fb4ef0e50d3337c13cb938f96462779cc7d0e15795c33d6640fdd9f",
+  "S5": "ab53d43796f40995bb8b7e04f22073acb0fa7e4f660572467512a047c72bc178",
+  "S7": "2a7a1091d7b4260e83eb539e811e6f540c4f496a04f2707dc35251c7a0f67243",
+  "S8v2": "9f59a75d7c63f58d916021228a122df5f3523f2aa8b64dc08b5875794869c0e1"
+ }
+}

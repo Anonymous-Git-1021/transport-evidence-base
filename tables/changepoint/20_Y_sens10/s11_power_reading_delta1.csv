@@ -1,0 +1,7 @@
+baseline,sample,min_power,median_power,reading
+N2,all,1.0,1.0,강화(연속 변화 증거)
+N2,fixed14,0.42,1.0,곡선만 보고
+N2,within,0.885,1.0,강화(연속 변화 증거)
+N3a,all,1.0,1.0,강화(연속 변화 증거)
+N3a,fixed14,0.09,1.0,곡선만 보고
+N3a,within,0.295,1.0,곡선만 보고
