@@ -298,7 +298,7 @@ component shares keeps an accounting difference distinct from a difference in re
 
 | scenario | delta_A | within_A | reweight_A | entry_A | delta_K | share_within | share_rew | share_entry |
 |---|---|---|---|---|---|---|---|---|
-| nan | -0.000 | -0.000 | -0.000 | 0.000 | -0.000 | nan | nan | nan |
+| null (nothing planted) | -0.000 | -0.000 | -0.000 | 0.000 | -0.000 | – | – | – |
 | W_within | 0.966 | 1.136 | -0.044 | -0.126 | -6.355 | 0.870 | 0.034 | 0.096 |
 | R_reweight | 0.075 | -0.000 | 0.085 | -0.010 | -1.222 | 0.000 | 0.897 | 0.103 |
 | N_entry | 0.718 | -0.000 | 0.093 | 0.625 | -3.324 | 0.000 | 0.130 | 0.870 |
